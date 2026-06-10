@@ -7,7 +7,7 @@
 
 
 ###################################################
-### code chunk number 2: shape_ds3
+### code chunk number 2: 01shape_ds3
 ###################################################
   library('opticskxi')
 
@@ -26,7 +26,7 @@
 
 
 ###################################################
-### code chunk number 3: multi_gauss
+### code chunk number 3: 02multi_gauss
 ###################################################
   n <- 1e3
   set.seed(0)
@@ -44,7 +44,7 @@
 
 
 ###################################################
-### code chunk number 4: multi_gauss_xi
+### code chunk number 4: 03multi_gauss_xi
 ###################################################
   optics_gauss <- dbscan::optics(multi_gauss, minPts = 30)
   xi_gauss <- dbscan::extractXi(optics_gauss, xi = 0.03)
@@ -52,14 +52,14 @@
 
 
 ###################################################
-### code chunk number 5: multi_gauss_kxi
+### code chunk number 5: 04multi_gauss_kxi
 ###################################################
   kxi_gauss <- opticskxi(optics_gauss, n_xi = 4, pts = 100)
   ggplot_optics(optics_gauss, groups = kxi_gauss)
 
 
 ###################################################
-### code chunk number 6: kxi_shapes_ds3
+### code chunk number 6: 05kxi_shapes_ds3
 ###################################################
   gg_shapes_optics <- dbscan::optics(multishapes[1:2]) %>%
     ggplot_optics(groups = opticskxi(., n_xi = 5, pts = 30))
@@ -70,7 +70,7 @@
 
 
 ###################################################
-### code chunk number 7: hla_metrics
+### code chunk number 7: 06hla_metrics
 ###################################################
   data('hla')
   m_hla <- hla[-c(1:2)] %>% scale
@@ -81,7 +81,7 @@
 
 
 ###################################################
-### code chunk number 8: hla_profiles
+### code chunk number 8: 07hla_profiles
 ###################################################
   gtable_kxi_profiles(df_kxi_hla) %>% plot
 
@@ -97,14 +97,14 @@
 
 
 ###################################################
-### code chunk number 10: hla_dimred
+### code chunk number 10: 08hla_dimred
 ###################################################
   fortify_pca(m_hla, sup_vars = data.frame(Clusters = clusters_hla)) %>%
     ggpairs('Clusters', ellipses = TRUE, variables = TRUE)
 
 
 ###################################################
-### code chunk number 11: crohn_metrics
+### code chunk number 11: 09crohn_metrics
 ###################################################
   data('crohn')
   m_crohn <- crohn[-c(1:6)] %>% scale
@@ -116,7 +116,7 @@
 
 
 ###################################################
-### code chunk number 12: crohn_profiles
+### code chunk number 12: 10crohn_profiles
 ###################################################
   gtable_kxi_profiles(df_kxi_crohn) %>% plot
 
@@ -133,7 +133,7 @@
 
 
 ###################################################
-### code chunk number 14: crohn_dimred
+### code chunk number 14: 11crohn_dimred
 ###################################################
   ica <- fortify_ica(m_crohn, n.comp = 4,
     sup_vars = data.frame(Clusters = clusters_crohn))
@@ -142,9 +142,7 @@
 
 
 ###################################################
-### code chunk number 15: crohn_dimred_23
+### code chunk number 15: 12crohn_dimred_23
 ###################################################
   ggpairs(ica, 'Clusters', axes = 2:3, ellipses = TRUE, variables = TRUE,
     n_vars = 3)
-
-

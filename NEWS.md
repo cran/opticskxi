@@ -1,3 +1,7 @@
+# opticskxi 1.2.2 (2026-06-10)
+
+* Fix tests
+
 # opticskxi 1.2.0 (2025-02-20)
 
 * New ensemble metrics vignette

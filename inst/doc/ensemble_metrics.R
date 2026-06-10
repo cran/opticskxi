@@ -87,5 +87,3 @@
               sup_vars = data.frame(Clusters = best_kxi$clusters)) %>%
     ggpairs('Clusters', ellipses = TRUE, axes = 1:4) %>%
     grid::grid.draw()
-
-

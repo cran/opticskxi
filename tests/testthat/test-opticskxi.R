@@ -16,7 +16,7 @@ test_opticskxi_pipeline <- function() {
 
   expect_equal(dim(kxi), c(40, 9))
 
-  expect_equal(as.vector(table(kxi$clusters[[1]])), c(59, 91))
+  expect_equal(sort(as.vector(table(kxi$clusters[[1]]))), c(59, 91))
 
   expect_equal(length(kxi$optics[[1]]), 8)
 
