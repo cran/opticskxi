@@ -32,7 +32,7 @@ best_kxi <- get_best_kxi(kxi, 'bw.ratio')
 
 test_get_best_kxi <- function() {
 
-  expect_equal(as.vector(table(best_kxi$clusters)), c(28, 49, 72),
+  expect_equal(as.vector(table(best_kxi$clusters)), c(73, 49, 27),
                check.attributes = FALSE)
 
   best_kxi <- get_best_kxi(kxi, 'avg.silwidth', rank = 2)

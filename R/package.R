@@ -17,9 +17,6 @@ NULL
 #' @importFrom magrittr %>%
 #' @name %>%
 #' @rdname pipe
-#' @param lhs A value or the magrittr placeholder.
-#' @param rhs A function call using the magrittr semantics.
-#' @return Result of rhs applied to lhs, see details in magrittr package.
 #' @export
 NULL
 
@@ -32,9 +29,6 @@ NULL
 #' @importFrom magrittr %<>%
 #' @name %<>%
 #' @rdname compound
-#' @param lhs An object which serves both as the initial value and as target.
-#' @param rhs a function call using the magrittr semantics.
-#' @return None, used to update the value of lhs.
 #' @export
 NULL
 
@@ -46,9 +40,6 @@ NULL
 #' @importFrom magrittr %$%
 #' @name %$%
 #' @rdname exposition
-#' @param lhs A list, environment, or a data.frame.
-#' @param rhs An expression where the names in lhs is available.
-#' @return Result of rhs applied to one or several names of lhs.
 #' @export
 NULL
 
